@@ -1,0 +1,26 @@
+--cpu Cortex-M3
+"starwargame\startup_stm32f103xb.o"
+"starwargame\main.o"
+"starwargame\gpio.o"
+"starwargame\stm32f1xx_it.o"
+"starwargame\stm32f1xx_hal_msp.o"
+"starwargame\oled.o"
+"starwargame\oled_data.o"
+"starwargame\stm32f1xx_hal_gpio_ex.o"
+"starwargame\stm32f1xx_hal_tim.o"
+"starwargame\stm32f1xx_hal_tim_ex.o"
+"starwargame\stm32f1xx_hal.o"
+"starwargame\stm32f1xx_hal_rcc.o"
+"starwargame\stm32f1xx_hal_rcc_ex.o"
+"starwargame\stm32f1xx_hal_gpio.o"
+"starwargame\stm32f1xx_hal_dma.o"
+"starwargame\stm32f1xx_hal_cortex.o"
+"starwargame\stm32f1xx_hal_pwr.o"
+"starwargame\stm32f1xx_hal_flash.o"
+"starwargame\stm32f1xx_hal_flash_ex.o"
+"starwargame\stm32f1xx_hal_exti.o"
+"starwargame\system_stm32f1xx.o"
+--strict --scatter "StarWarGame\StarWarGame.sct"
+--summary_stderr --info summarysizes --map --load_addr_map_info --xref --callgraph --symbols
+--info sizes --info totals --info unused --info veneers
+--list "StarWarGame.map" -o StarWarGame\StarWarGame.axf

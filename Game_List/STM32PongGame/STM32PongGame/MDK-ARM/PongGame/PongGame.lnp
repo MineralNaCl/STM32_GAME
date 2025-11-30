@@ -1,0 +1,25 @@
+--cpu Cortex-M3
+"ponggame\startup_stm32f103xb.o"
+"ponggame\main.o"
+"ponggame\stm32f1xx_it.o"
+"ponggame\stm32f1xx_hal_msp.o"
+"ponggame\oled.o"
+"ponggame\oled_data.o"
+"ponggame\stm32f1xx_hal_gpio_ex.o"
+"ponggame\stm32f1xx_hal_tim.o"
+"ponggame\stm32f1xx_hal_tim_ex.o"
+"ponggame\stm32f1xx_hal.o"
+"ponggame\stm32f1xx_hal_rcc.o"
+"ponggame\stm32f1xx_hal_rcc_ex.o"
+"ponggame\stm32f1xx_hal_gpio.o"
+"ponggame\stm32f1xx_hal_dma.o"
+"ponggame\stm32f1xx_hal_cortex.o"
+"ponggame\stm32f1xx_hal_pwr.o"
+"ponggame\stm32f1xx_hal_flash.o"
+"ponggame\stm32f1xx_hal_flash_ex.o"
+"ponggame\stm32f1xx_hal_exti.o"
+"ponggame\system_stm32f1xx.o"
+--strict --scatter "PongGame\PongGame.sct"
+--summary_stderr --info summarysizes --map --load_addr_map_info --xref --callgraph --symbols
+--info sizes --info totals --info unused --info veneers
+--list "PongGame.map" -o PongGame\PongGame.axf
